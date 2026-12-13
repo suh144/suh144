@@ -11,7 +11,7 @@ I enjoy designing and building practical software end-to-end: from zero-API loca
 - **Languages:** Python, C#, C, C++, Solidity, JavaScript, SQL, HTML5, CSS3
 - **Frameworks & AI:** FastAPI, Flask, ASP.NET Core, Entity Framework Core, React, Streamlit, Ollama (local LLM inference), Hardhat, Ethers.js
 - **Databases & Geospatial:** PostgreSQL, PostGIS, SQLite, MongoDB
-- **Design & Engineering Tools:** Figma, Adobe Illustrator & Photoshop, Git/GitHub, Wireshark, Cisco Packet Tracer, Draw.io
+- **Design & Engineering Tools:** Figma, Adobe Illustrator & Photoshop, Git/GitHub, Wireshark, Cisco Packet Tracer, Draw.io, Archimate
 
 ---
 
